@@ -126,6 +126,7 @@ $wpcli_languageoffline_init = function () {
 			'_site_transient_update_themes',
 			'_site_transient_timeout_theme_roots',
 			'_site_transient_theme_roots',
+			'deferred_translation_updates',
 		) as $option ) {
 			add_filter( "default_option_{$option}", '__return_false' );
 		}
